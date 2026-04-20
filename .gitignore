@@ -1,0 +1,4 @@
+node_modules/
+db.json
+frontend/node_modules/
+.env

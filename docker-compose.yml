@@ -1,0 +1,16 @@
+version: '3.8'
+services:
+  backend:
+    build:
+      context: ./
+      dockerfile: Dockerfile
+    container_name: ma_tool_backend
+    ports:
+      - '3000:3000'
+    volumes:
+      - backend_data:/data
+    environment:
+      - JWT_SECRET=changeme
+volumes:
+  backend_data:
+    driver: local
